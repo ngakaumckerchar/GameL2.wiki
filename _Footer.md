@@ -103,6 +103,12 @@ When building the program the initial planning helped set the larger targets / n
 
 The version control was helpful as I did lose some of my code somehow but that part was in an older version so I was able to go back and get it and incorporate it back into the current file.
 
+Feedback 
+
+replay button
+
+//add in a button that will restart the game
+
 References 
 
 https://stackoverflow.com/questions/72881629/how-do-i-add-a-restart-button-in-html-javascript-flappy-bird-type-game
