@@ -8,6 +8,59 @@ What Controlls
 
 arrow keys
 
+List Function Needed
+
+*behaviour in the function
+
+EnemyMove //forEach loop through enemies array moving changing x and y pos
+
+// if enemy is out of bottom edge of canvas then move back to top and move down the screen again
+
+// if touching player then set gamerun to false
+
+drawEnemy //forEach loop through enemies array and draw using colorRect function
+
+drawSprite // defines/draws the sprite image
+
+colorRect // draws rectangle gets x,y,w,h, color
+
+colorText // draws text gets x,y,w,h, color
+
+keyPressed // when key pressed player moves
+
+keyReleased // when key released player stops moves
+
+makeEnemy // get all enemy variables
+
+// create enemy object that holds variables
+
+// push enemy object into enemies array
+
+Mainloop // runs 60times per second basic runs game
+
+//if gameRun == true then run all functions inside it
+
+// if gameRun is false then display endgame score and username
+
+PlayerMove // if keypressed == true (eg left_key)
+
+//Then change playerXpos by playerXspeed
+
+makeStar// get all enemy variables
+
+// create star object that holds variables
+
+// push star object into stars array
+
+starMove //forEach loop through stars array moving changing x and y pos
+
+// if star is out of bottom edge of canvas then move back to top and move down the screen again
+
+loadImgAssests// loads the sprite sheet image
+
+playerAnimation// what changes/cycles through image sprites
+
+ 
 Array
 
 Enemies (hold multiple objects for enemy info)
